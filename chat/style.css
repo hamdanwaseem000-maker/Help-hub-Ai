@@ -1,0 +1,33 @@
+.hero {
+    background: var(--dark)
+}
+
+.two {
+    grid-template-columns: 1.4fr 1fr
+}
+
+.msg {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 16px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: flex-start
+}
+
+.msg .time {
+    flex-shrink: 0;
+    font-size: 12px;
+    color: var(--primary-deep);
+    background: var(--primary-soft);
+    padding: 6px 10px;
+    border-radius: 999px
+}
+
+@media(max-width:900px) {
+    .two {
+        grid-template-columns: 1fr
+    }
+}

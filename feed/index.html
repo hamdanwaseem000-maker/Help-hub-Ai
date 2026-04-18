@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Explore · HelpHub AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/theme.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="nav-slot"></div>
+  <main class="container section">
+    <section class="card-dark hero">
+      <span class="eyebrow">EXPLORE / FEED</span>
+      <h1 class="display" style="color:#fff;margin-top:14px">Browse help requests with filterable community context.
+      </h1>
+      <p style="color:rgba(255,255,255,.72);margin-top:12px">Filter by category, urgency, skills, and location to
+        surface the best matches.</p>
+    </section>
+    <div class="grid two" style="margin-top:24px">
+      <aside class="card">
+        <span class="eyebrow">FILTERS</span>
+        <h2 class="display-sm" style="margin-top:10px">Refine the feed</h2>
+        <div class="field" style="margin-top:18px"><label>Category</label>
+          <select class="select" id="f-cat">
+            <option value="">All categories</option>
+            <option>Web Development</option>
+            <option>Design</option>
+            <option>Career</option>
+            <option>Data Science</option>
+            <option>Community</option>
+          </select>
+        </div>
+        <div class="field" style="margin-top:14px"><label>Urgency</label>
+          <select class="select" id="f-urg">
+            <option value="">All urgency levels</option>
+            <option>High</option>
+            <option>Medium</option>
+            <option>Low</option>
+          </select>
+        </div>
+        <div class="field" style="margin-top:14px"><label>Skills</label>
+          <input class="input" id="f-skill" placeholder="React, Figma, Git/GitHub" />
+        </div>
+        <div class="field" style="margin-top:14px"><label>Location</label>
+          <input class="input" id="f-loc" placeholder="Karachi, Lahore, Remote" />
+        </div>
+        <button class="btn btn-outline" id="reset" style="margin-top:18px;width:100%;justify-content:center">Reset
+          filters</button>
+      </aside>
+      <section>
+        <div id="list" class="grid" style="gap:16px"></div>
+      </section>
+    </div>
+  </main>
+  <div id="footer-slot"></div>
+  <script src="../shared/store.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

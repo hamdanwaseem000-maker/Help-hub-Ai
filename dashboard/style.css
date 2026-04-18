@@ -1,0 +1,15 @@
+.hero {
+    background: var(--dark)
+}
+
+.two {
+    grid-template-columns: 2fr 1fr
+}
+
+@media(max-width:900px) {
+
+    .two,
+    .stats {
+        grid-template-columns: 1fr !important
+    }
+}

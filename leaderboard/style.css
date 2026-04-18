@@ -1,0 +1,41 @@
+.hero {
+    background: var(--dark)
+}
+
+.two {
+    grid-template-columns: 1fr 1fr
+}
+
+.rank {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px
+}
+
+.rank .grow {
+    flex: 1
+}
+
+.bar {
+    height: 8px;
+    background: var(--border);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-top: 8px
+}
+
+.bar>span {
+    display: block;
+    height: 100%;
+    background: linear-gradient(90deg, #f3b53a, var(--primary))
+}
+
+@media(max-width:900px) {
+    .two {
+        grid-template-columns: 1fr
+    }
+}

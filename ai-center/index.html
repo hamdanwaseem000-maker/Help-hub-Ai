@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Center · HelpHub AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/theme.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="nav-slot"></div>
+  <main class="container section">
+    <section class="card-dark hero">
+      <span class="eyebrow">AI CENTER</span>
+      <h1 class="display" style="color:#fff;margin-top:14px">See what the platform intelligence is noticing.</h1>
+      <p style="color:rgba(255,255,255,.72);margin-top:12px">AI-like insights summarize demand trends, helper readiness,
+        urgency signals, and request recommendations.</p>
+    </section>
+    <div class="grid three" style="margin-top:24px">
+      <div class="stat">
+        <div class="label">Trend pulse</div> <br>
+        <div class="num" id="trend">Web<br/>Development</div>
+        <div class="desc">Most common support area <br>based on active community <br> requests.</div>
+      </div>
+      <div class="stat">
+        <div class="label">Urgency watch</div> <br>
+        <div class="num" id="urg">2</div> <br>
+        <div class="desc">Requests currently flagged <br> high priority by the urgency <br> detector.</div>
+      </div>
+      <div class="stat">
+        <div class="label">Mentor pool</div> <br>
+        <div class="num" id="mentors">2</div> <br>
+        <div class="desc">Trusted helpers with strong <br> response history and <br> contribution signals.</div>
+      </div>
+    </div>
+    <section class="card" style="margin-top:24px">
+      <span class="eyebrow">AI RECOMMENDATIONS</span>
+      <h2 class="display-sm" style="margin-top:10px">Requests needing attention</h2>
+      <div id="recs" style="margin-top:18px;display:grid;gap:12px"></div>
+
+       <div class="request-card">
+      <h4>Need help</h4>
+      <p>AI summary: Web Development request with high urgency. Best suited for members with relevant expertise.</p>
+      <div class="tags">
+        <span class="tag">Web Development</span>
+        <span class="tag high">High</span>
+      </div>
+    </div>
+
+    <div class="request-card">
+      <h4>Need help making my portfolio responsive before demo day</h4>
+      <p>Responsive layout issue with a short deadline. Best helpers are frontend mentors comfortable with CSS grids and media queries.</p>
+      <div class="tags">
+        <span class="tag">Web Development</span>
+        <span class="tag high">High</span>
+      </div>
+    </div>
+
+    <div class="request-card">
+      <h4>Looking for Figma feedback on a volunteer event poster</h4>
+      <p>A visual design critique request where feedback on hierarchy, spacing, and messaging would create the most value.</p>
+      <div class="tags">
+        <span class="tag">Design</span>
+        <span class="tag medium">Medium</span>
+      </div>
+    </div>
+
+    <div class="request-card">
+      <h4>Need mock interview support for internship applications</h4>
+      <p>Career coaching request focused on confidence-building, behavioral answers, and entry-level frontend interviews.</p>
+      <div class="tags">
+        <span class="tag">Career</span>
+        <span class="tag low">Low</span>
+      </div>
+    </div>
+
+    </section>
+  </main>
+  <div id="footer-slot"></div>
+  <script src="../shared/store.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

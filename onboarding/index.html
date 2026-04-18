@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Onboarding · HelpHub AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/theme.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="nav-slot"></div>
+  <main class="container section">
+    <section class="card-dark hero">
+      <span class="eyebrow">ONBOARDING</span>
+      <h1 class="display" style="color:#fff;margin-top:14px">Set up your community profile.</h1>
+      <p style="color:rgba(255,255,255,.72);margin-top:12px;max-width:60ch;line-height:1.6">Tell us who you are. AI will
+        suggest skills and help areas based on your interests.</p>
+    </section>
+    <div class="grid two" style="margin-top:24px">
+      <section class="card">
+        <span class="eyebrow">PROFILE BASICS</span>
+        <h2 class="display-sm" style="margin-top:10px">Identity</h2>
+        <form id="onboard" style="margin-top:18px;display:grid;gap:14px">
+          <div class="field"><label>Name</label><input class="input" id="name" placeholder="e.g. Ayesha Khan" /></div>
+          <div class="field"><label>Skills (comma separated)</label><input class="input" id="skills"
+              placeholder="Figma, React, JavaScript" /></div>
+          <div class="field"><label>Interests</label><input class="input" id="interests"
+              placeholder="Hackathons, UI/UX, Open Source" /></div>
+          <div class="field"><label>Location</label><input class="input" id="location"
+              placeholder="Karachi, Lahore, Remote" /></div>
+          <button class="btn btn-primary" type="submit" style="justify-content:center">Save and continue</button>
+        </form>
+      </section>
+      <aside class="card card-light">
+        <span class="eyebrow">AI ASSISTANT</span>
+        <h2 class="display-sm" style="margin-top:10px">Smart suggestions</h2>
+        <div class="ai-row"><span>Suggested skills</span><strong id="ai-skills">—</strong></div>
+        <div class="ai-row"><span>Suggested help areas</span><strong id="ai-areas">—</strong></div>
+        <div class="ai-row"><span>Detected role fit</span><strong id="ai-role">Both</strong></div>
+        <p class="muted" style="font-size:13px;margin-top:14px">Type into the fields and AI will surface skills, help
+          areas, and a recommended role.</p>
+      </aside>
+    </div>
+  </main>
+  <div id="footer-slot"></div>
+  <script src="../shared/store.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

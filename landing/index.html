@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HelpHub AI – Find help faster. Become help that matters.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/theme.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="nav-slot"></div>
+  <main class="container section">
+    <div class="hero-grid">
+      <section class="card hero-card">
+        <span class="eyebrow">SMIT GRAND CODING NIGHT 2026</span>
+        <h1 class="display" style="margin-top:14px">Find help faster.<br />Become help that matters.</h1>
+        <p class="lead" style="margin-top:18px">HelpHub AI is a community-powered support network for students, mentors,
+          creators, and builders. Ask for help, offer help, track impact, and let AI surface smarter matches across the
+          platform.</p>
+        <div class="row" style="margin-top:22px">
+          <a class="btn btn-primary" href="../dashboard/index.html">Open product demo</a>
+          <a class="btn btn-outline" href="../create-request/index.html">Post a request</a>
+        </div>
+        <div class="grid stats-grid" style="margin-top:34px;grid-template-columns:repeat(3,1fr)">
+          <div class="stat">
+            <div class="label">Members</div>
+            <div class="num">384+</div>
+            <div class="desc">Students, mentors, and helpers in the loop.</div>
+          </div>
+          <div class="stat">
+            <div class="label">Requests</div>
+            <div class="num">72+</div>
+            <div class="desc">Support posts shared across learning journeys.</div>
+          </div>
+          <div class="stat">
+            <div class="label">Solved</div>
+            <div class="num">69+</div>
+            <div class="desc">Problems resolved through fast community action.</div>
+          </div>
+        </div>
+      </section>
+      <aside class="card-dark hero-aside">
+        <div style="position:relative">
+          <span class="eyebrow">LIVE PRODUCT FEEL</span>
+          <div class="bubble"></div>
+        </div>
+        <h2 class="display-sm" style="margin-top:14px;color:#fff">More than a form. More like an ecosystem.</h2>
+        <p style="color:rgba(255,255,255,.72);margin-top:14px;font-size:14px;line-height:1.6">A polished multi-page
+          experience inspired by product platforms, with AI summaries, trust scores, contribution signals,
+          notifications, and leaderboard momentum built directly in HTML, CSS, JavaScript, and LocalStorage.</p>
+        <div class="feat">
+          <h4>AI request intelligence</h4>
+          <p>Auto-categorization, urgency detection, tags, rewrite suggestions, and trend snapshots.</p>
+        </div>
+        <div class="feat">
+          <h4>Community trust graph</h4>
+          <p>Badges, helper rankings, trust score boosts, and visible contribution history.</p>
+        </div>
+        <div class="feat">
+          <h4>100%</h4>
+          <p>Top trust score currently active across the sample mentor network.</p>
+        </div>
+      </aside>
+    </div>
+
+    <section style="margin-top:64px">
+      <span class="eyebrow">CORE FLOW</span>
+      <div class="between" style="margin-top:8px">
+        <h2 class="display-sm" style="max-width:18ch">From struggling alone to solving together</h2>
+        <a class="btn btn-outline" href="../onboarding/index.html">Try onboarding AI</a>
+      </div>
+      <div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:24px">
+        <div class="card">
+          <h3>Ask for help clearly</h3>
+          <p class="lead" style="margin-top:8px">Create structured requests with category, urgency, AI suggestions, and
+            tags that attract the right people.</p>
+        </div>
+        <div class="card">
+          <h3>Discover the right people</h3>
+          <p class="lead" style="margin-top:8px">Use the explore feed, helper lists, notifications, and messaging to
+            move quickly once a match happens.</p>
+        </div>
+        <div class="card">
+          <h3>Track real contribution</h3>
+          <p class="lead" style="margin-top:8px">Trust scores, badges, solved requests, and rankings help the community
+            recognize meaningful support.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:64px">
+      <span class="eyebrow">FEATURED REQUESTS</span>
+      <div class="between" style="margin-top:8px">
+        <h2 class="display-sm" style="max-width:22ch">Community problems currently in motion</h2>
+        <a class="btn btn-outline" href="../feed/index.html">View full feed</a>
+      </div>
+      <div id="featured" class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:24px"></div>
+    </section>
+  </main>
+  <div id="footer-slot"></div>
+  <script src="../shared/store.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

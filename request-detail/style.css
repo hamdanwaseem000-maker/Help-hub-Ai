@@ -1,0 +1,16 @@
+.hero {
+    background: var(--dark)
+}
+
+.two {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 24px;
+    margin-top: 24px
+}
+
+@media(max-width:900px) {
+    .two {
+        grid-template-columns: 1fr
+    }
+}

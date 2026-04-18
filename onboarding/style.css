@@ -1,0 +1,26 @@
+.hero {
+    background: var(--dark)
+}
+
+.two {
+    grid-template-columns: 1fr 1fr
+}
+
+.ai-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px
+}
+
+.ai-row strong {
+    color: var(--primary-deep)
+}
+
+@media(max-width:900px) {
+    .two {
+        grid-template-columns: 1fr
+    }
+}

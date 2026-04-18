@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard · HelpHub AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/theme.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="nav-slot"></div>
+  <main class="container section">
+    <section class="card-dark hero">
+      <span class="eyebrow">DASHBOARD</span>
+      <h1 class="display" style="color:#fff;margin-top:14px" id="hello">Welcome back.</h1>
+      <p style="color:rgba(255,255,255,.7);margin-top:12px;max-width:60ch">Track requests, helper momentum, and AI
+        suggestions across the community.</p>
+    </section>
+    <div class="grid stats" style="margin-top:24px;grid-template-columns:repeat(4,1fr)">
+      <div class="stat">
+        <div class="label">Trust score</div>
+        <div class="num" id="trust">—</div>
+        <div class="desc">Your reputation across solved requests.</div>
+      </div>
+      <div class="stat">
+        <div class="label">Open requests</div>
+        <div class="num" id="open">—</div>
+        <div class="desc">Currently live in the community feed.</div>
+      </div>
+      <div class="stat">
+        <div class="label">Solved</div>
+        <div class="num" id="solved">—</div>
+        <div class="desc">Marked complete by requester.</div>
+      </div>
+      <div class="stat">
+        <div class="label">Helpers active</div>
+        <div class="num" id="helpers">—</div>
+        <div class="desc">Ready to support across categories.</div>
+      </div>
+    </div>
+    <div class="grid two" style="margin-top:24px">
+      <section class="card">
+        <div class="between">
+          <h2 class="display-sm">Recent activity</h2><a class="btn btn-outline" href="../feed/index.html">View feed</a>
+        </div>
+        <div id="activity" style="margin-top:18px;display:grid;gap:12px"></div>
+      </section>
+      <aside class="card card-light">
+        <span class="eyebrow">QUICK ACTIONS</span>
+        <h2 class="display-sm" style="margin-top:10px">Move fast</h2>
+        <div style="display:grid;gap:10px;margin-top:18px">
+          <a class="btn btn-primary" href="../create-request/index.html">Post a new request</a>
+          <a class="btn btn-outline" href="../feed/index.html">Browse the feed</a>
+          <a class="btn btn-outline" href="../ai-center/index.html">Open AI Center</a>
+          <a class="btn btn-outline" href="../leaderboard/index.html">View leaderboard</a>
+          <a class="btn btn-ghost" href="../profile/index.html">Edit profile</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <div id="footer-slot"></div>
+  <script src="../shared/store.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

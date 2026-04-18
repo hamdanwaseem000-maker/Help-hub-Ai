@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Messages · HelpHub AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/theme.css"><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="nav-slot"></div>
+<main class="container section">
+  <section class="card-dark hero">
+    <span class="eyebrow">INTERACTION / MESSAGING</span>
+    <h1 class="display" style="color:#fff;margin-top:14px">Keep support moving through direct communication.</h1>
+    <p style="color:rgba(255,255,255,.72);margin-top:12px">Basic messaging gives helpers and requesters a clear follow-up path once a match happens.</p>
+  </section>
+  <div class="grid two" style="margin-top:24px">
+    <section class="card">
+      <span class="eyebrow">CONVERSATION STREAM</span>
+      <h2 class="display-sm" style="margin-top:10px">Recent messages</h2>
+      <div id="msgs" style="margin-top:18px;display:grid;gap:12px"></div>
+    </section>
+    <aside class="card card-light">
+      <span class="eyebrow">SEND MESSAGE</span>
+      <h2 class="display-sm" style="margin-top:10px">Start a conversation</h2>
+      <form id="send" style="margin-top:18px;display:grid;gap:14px">
+        <div class="field"><label>To</label>
+          <select class="select" id="to"></select>
+        </div>
+        <div class="field"><label>Message</label><textarea class="textarea" id="text" placeholder="Share support details, ask for files, or suggest next steps."></textarea></div>
+        <button class="btn btn-primary" type="submit" style="justify-content:center">Send</button>
+      </form>
+    </aside>
+  </div>
+</main>
+<div id="footer-slot"></div>
+<script src="../shared/store.js"></script><script src="script.js"></script>
+</body></html>

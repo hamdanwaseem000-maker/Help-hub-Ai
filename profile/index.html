@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Profile · HelpHub AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/theme.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="nav-slot"></div>
+  <main class="container section">
+    <section class="card-dark hero" id="hero"></section>
+    <div class="grid two" style="margin-top:24px">
+      <section class="card">
+        <span class="eyebrow">PUBLIC PROFILE</span>
+        <h2 class="display-sm" style="margin-top:10px">Skills and reputation</h2>
+        <div id="public" style="margin-top:18px"></div>
+      </section>
+      <section class="card card-light">
+        <span class="eyebrow">EDIT PROFILE</span>
+        <h2 class="display-sm" style="margin-top:10px">Update your identity</h2>
+        <form id="edit" style="margin-top:18px;display:grid;gap:14px">
+          <div class="grid" style="grid-template-columns:1fr 1fr">
+            <div class="field"><label>Name</label><input class="input" id="name" /></div>
+            <div class="field"><label>Location</label><input class="input" id="loc" /></div>
+          </div>
+          <div class="field"><label>Skills</label><input class="input" id="skills" /></div>
+          <div class="field"><label>Interests</label><input class="input" id="interests" /></div>
+          <button class="btn btn-primary" type="submit" style="justify-content:center">Save profile</button>
+        </form>
+      </section>
+    </div>
+  </main>
+  <div id="footer-slot"></div>
+  <script src="../shared/store.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

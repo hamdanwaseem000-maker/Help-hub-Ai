@@ -1,0 +1,18 @@
+.hero {
+    background: var(--dark)
+}
+
+.notif {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px
+}
+
+.notif.read {
+    opacity: .65
+}
